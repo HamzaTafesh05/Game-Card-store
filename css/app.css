@@ -1,0 +1,116 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#111;
+  color:#fff;
+  min-height:100vh;
+}
+
+.page-card{
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 28px;
+  background: #1b1b1b;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+
+.page-title{
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.page-subtitle{
+  margin: 6px 0 18px;
+  color: #ddd;
+  text-align: center;
+}
+
+.actions{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 18px 0 24px;
+}
+
+.action-btn{
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #ff4757;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover{
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+.action-btn.secondary{
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.action-btn.secondary:hover{
+  background: rgba(255,255,255,0.14);
+}
+
+.action-btn.admin{
+  background: #b30000;
+}
+
+.table-wrap{
+  overflow-x: auto;
+  margin-top: 14px;
+}
+
+.app-table{
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+}
+
+.app-table th,
+.app-table td{
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.app-table th{
+  background: rgba(255,255,255,0.06);
+  color: #ff4757;
+  text-align: left;
+  font-weight: 600;
+}
+
+.notice{
+  text-align: center;
+  color: #ddd;
+  margin-top: 16px;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+  .page-card{
+    margin: 30px 14px;
+    padding: 22px;
+  }
+  .page-title{
+    font-size: 26px;
+  }
+}

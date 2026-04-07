@@ -1,0 +1,75 @@
+/* ===== PROFILE PAGE ===== */
+
+.profile-container{
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 28px;
+  background: #1b1b1b;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+
+.profile-title{
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Table */
+.profile-table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.profile-table th,
+.profile-table td{
+  padding: 14px 16px;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.profile-table th{
+  text-align: left;
+  background: rgba(255,255,255,0.06);
+  color: #ff4757;
+  font-weight: 600;
+  width: 30%;
+}
+
+.profile-table td{
+  color: #eee;
+}
+
+/* Action button */
+.profile-actions{
+  margin-top: 22px;
+  text-align: center;
+}
+
+.profile-btn{
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: #ff4757;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.profile-btn:hover{
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media(max-width: 600px){
+  .profile-container{
+    margin: 30px 14px;
+    padding: 22px;
+  }
+  .profile-title{
+    font-size: 26px;
+  }
+}

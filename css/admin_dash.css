@@ -1,0 +1,290 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #5d5e5f;
+  /* background-color: #8f9192; */
+  /* Light background for contrast */
+}
+
+.admin_dashboard {
+  display: flex;
+  /* Makes children (Sidebar + Content) sit side-by-side */
+  max-width: 1400px;
+  /* Limits width so it doesn't stretch too far */
+  margin: 30px auto;
+  /* Centers the container horizontally */
+  background-color: #fff;
+  /* White background for the dashboard card */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  /* Adds a subtle shadow */
+  min-height: 80vh;
+  /* Ensures it looks like a dashboard even if empty */
+}
+
+.admin_sidebar {
+  width: 250px;
+  /* Fixed width for sidebar */
+  background-color: rgb(23, 23, 23);
+  border-right: 1px solid #ccc;
+  box-shadow: 20px 0 50px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  /* flex-shrink: 0; */
+  /* Prevents sidebar from shrinking */
+  display: flex;
+  flex-direction: column;
+  /* نخلي العناصر تحت بعض بدل الاساسي لل فليكس */
+  justify-content: center;
+  /* تثبيت على محور في  (V-Axis) */
+  align-items: center;
+  /* محور اتش  تثبيت افقي */
+  text-align: center;
+  /* ترصيص الكلام */
+}
+/* تعديل ستايل الليست الجانبية */
+.admin_sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  /* Center the list itself */
+  /* display: flex;
+            flex-direction: column;
+            justify-content: center; */
+  /* Keep the group in the middle */
+  /* align-items: center; */
+  /* Adds space between the buttons */
+  gap: 128px;
+}
+
+.admin_sidebar li {
+  margin-bottom: 5px;
+  /* Space between items */
+}
+
+/* Make the form fill the space */
+.admin_sidebar form {
+  width: 100%;
+  /* Form takes full width of the list item */
+  display: flex;
+  /* Use flex to center the button inside the form if needed */
+  justify-content: center;
+}
+/* تزين الازرار */
+.admin_sidebar button {
+  background-color: rgb(23, 23, 23);
+  width: 100%;
+  /*  تحويل خط الازرار ل سميك وحلو */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  /* background: none; */
+  border: none;
+  padding: 15px 20px;
+  font-size: 16px;
+  color: #ffffffff;
+  /* Text color */
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+/* ستايل الهوفر */
+.admin_sidebar button:hover {
+  /* background-color: #ffffffff;
+  color: black; */
+  border-bottom: 4px solid #ff4757;
+  border-radius: 16px;
+  color: rgb(243, 167, 167);
+  padding-left: 25px;
+}
+
+.admin_content {
+  background-color: #8f9192;
+  flex: 1;
+  padding: 40px;
+}
+.table_div {
+  max-height: 500px; /* Set your desired height */
+  overflow-y: auto;  /* Adds scrollbar only when needed */
+  border: 1px solid #ccc;
+}
+
+table {
+  width: 100%;
+  /* border: 1px solid #ccc; */
+  border-collapse: collapse;
+}
+tr:nth-child(even) {
+  background-color: #bcbaba5e;
+}
+th, td {
+  /* border: 1px solid #ccc; */
+  padding: 12px;
+  text-align: center;
+}
+th {
+  background-color: #2e2e2ef9;
+  color: white;
+  top:0;
+  /* z-index: 1; */
+  position: sticky;
+}
+/* .product_table{
+  position: sticky;
+} */
+.add_product_table th{
+    background-color: rgba(46, 47, 75, 0.701);
+}
+.add_product_table input{
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #cccccc5d;
+    border-bottom: 2px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: rgba(181, 180, 180, 0.426);
+}
+.add_product_table #new_category{
+    margin-top: 8px;
+    padding: 8px;
+    width: 50%;
+    box-sizing: border-box;
+}
+.add_product_table input:focus{
+    border-bottom: 4px solid #000000d1;
+    outline: none;
+    background-color: #ffffff;
+}
+.add_product_table select{
+    padding: 8px;
+    width: 50%;
+    box-sizing: border-box;
+    border: 1px solid #cccccc5d;
+    border-bottom: 2px solid #cccccc;
+    border-radius: 16px;
+    font-size: 14px;
+}
+.cat-row{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.add_product_table select:focus{
+    border: 2px solid #000000d1;
+    outline: none;
+    background-color: #ffffff;
+}
+.add_product_table textarea{
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #cccccc5d;
+    border-bottom: 2px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: rgba(181, 180, 180, 0.426);
+}
+.add_product_table textarea:focus{
+    border-bottom: 2px solid #000000d1;
+    outline: none;
+    background-color: #ffffff;
+    border-left: 2px solid #000000d1;
+}
+.add_product_btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgba(10, 10, 10, 0.615);
+    color: #ffffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.add_product_btn:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.editP_btn {
+    padding: 8px 16px;
+    margin: 0 5px;
+    background-color: rgba(5, 8, 101, 0.748);
+    color: #ffffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.addKBtn{
+  background-color: green;
+  padding: 4px 8px;
+  border-radius: 50%;
+  border: 1px solid #ffffff00;
+}
+.addKBtn:hover{
+  background-color: rgb(0, 100, 0);
+  color: #ffffff;
+  cursor:pointer;
+}
+.editP_btn:hover {
+    background-color: rgb(2, 2, 61);
+    color: rgb(255, 255, 255);
+}
+.delete_btn{
+    padding: 8px 16px;
+    margin: 0 5px;
+    background-color: rgba(101, 8, 8, 0.748);
+    color: #ffffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.delete_btn:hover {
+    background-color: rgb(61, 2, 2);
+    color: rgb(255, 255, 255);
+}
+.roleBtn{
+    padding: 4px 8px;
+    background-color: rgba(25, 107, 123, 0.748);
+    color: #ffffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.roleBtn:hover {
+    background-color: rgb(10, 60, 70);
+    color: rgb(255, 255, 255);
+}
+.keyOrder{
+    padding: 4px 8px;
+    background-color: rgba(162, 143, 48, 0.529);
+    color: #ffffffff;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.priceOrder{
+    padding: 2px 4px;
+    background-color: rgba(17, 26, 124, 0.634);
+    color: #ffffffff;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.itemDetail{
+    padding: 4px 8px;
+    margin: 8px;
+    background-color: rgba(56, 134, 60, 0.748);
+    color: #ffffffff;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}

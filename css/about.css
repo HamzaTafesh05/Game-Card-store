@@ -1,0 +1,63 @@
+.about-hero{
+    position: relative;
+    height: 300px;
+    display: flex;
+    background-color:#111;
+    align-items:center;
+    justify-content: center;
+    color:#fff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+.about-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+.about-content{
+    position: relative;
+    max-width: 700px;
+    padding: 20px;
+}
+.about-content h1{
+    font-size: 38px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.about-content p{
+    font-size: 18px;
+    color:#ddd;
+    padding-left: 40px;
+}
+.about-info{
+    background:#111;
+    color:#fff;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+.about-info .container{
+    max-width: 900px;
+    margin: 0 auto;
+}
+.about-info h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    color:#ff4757;
+}
+.about-info p{
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color:#ccc;
+}
+@media (max-width:768px) {
+    .about-content{
+        font-size: 28px;
+    }
+    .about-info{
+        font-size: 24px;
+    }
+    .about-info p{
+        font-size: 14px;
+    }
+}

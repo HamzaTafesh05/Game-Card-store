@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+.footer{
+    background-color:#1b1b1b;
+    color:#ccc;
+    padding: 50px 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+.footer-container{
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 30px;
+}
+.footer-box h3{
+    color:#fff;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.footer-box ul{
+    list-style: none;
+    padding: 0;
+}
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+.footer-box a{
+    color:#ccc;
+    text-decoration: none;
+    transition: all 0.3s ease ;
+}
+.footer-box a:hover{
+    color:#00ffff;
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
